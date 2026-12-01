@@ -1,0 +1,258 @@
+:root {
+    color-scheme: light;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: #202b2a;
+    background: #f3f6f4;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+header,
+main {
+    width: min(900px, calc(100% - 32px));
+    margin: 0 auto;
+}
+
+header {
+    padding: 32px 0 18px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+main {
+    padding-bottom: 48px;
+}
+
+.toolbar,
+.editor-heading,
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.toolbar {
+    margin: 12px 0 20px;
+}
+
+button,
+.button-link {
+    display: inline-block;
+    border: 0;
+    border-radius: 6px;
+    padding: 10px 16px;
+    color: white;
+    background: #176b58;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+button:hover,
+.button-link:hover {
+    background: #105341;
+}
+
+button.secondary {
+    color: #263634;
+    background: #e4eae7;
+}
+
+button.secondary:hover {
+    background: #d3ddda;
+}
+
+.level-row,
+.panel,
+#create-form {
+    border: 1px solid #dce4e0;
+    border-radius: 8px;
+    background: white;
+}
+
+.level-row {
+    display: grid;
+    grid-template-columns: 52px 1fr auto;
+    align-items: center;
+    gap: 16px;
+    margin: 10px 0;
+    padding: 16px;
+}
+
+.level-order {
+    display: grid;
+    width: 40px;
+    height: 40px;
+    place-items: center;
+    border-radius: 50%;
+    background: #e8f2ee;
+    color: #176b58;
+    font-weight: 700;
+}
+
+.level-details h2,
+.level-details p {
+    margin: 0;
+}
+
+.level-details h2 {
+    font-size: 1rem;
+}
+
+.level-details p,
+.hint,
+.empty-state {
+    color: #62706c;
+    font-size: .9rem;
+}
+
+#create-form {
+    display: flex;
+    align-items: end;
+    gap: 12px;
+    padding: 16px;
+}
+
+#create-form label {
+    flex: 1;
+}
+
+.panel {
+    margin: 16px 0;
+    padding: 20px;
+}
+
+.editor-heading {
+    margin-bottom: 18px;
+}
+
+.editor-heading h2 {
+    margin: 0;
+}
+
+.field-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+}
+
+input,
+select {
+    display: block;
+    width: 100%;
+    margin-top: 6px;
+    border: 1px solid #c8d2ce;
+    border-radius: 5px;
+    padding: 9px;
+    background: white;
+    color: inherit;
+    font: inherit;
+}
+
+input[type="file"] {
+    padding: 6px;
+}
+
+input[type="checkbox"] {
+    width: auto;
+    margin: 6px auto;
+}
+
+.hint {
+    margin: 6px 0 0;
+    font-weight: 400;
+}
+
+.section-heading {
+    margin: 4px 0 10px;
+}
+
+.section-heading h3 {
+    margin: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 8px;
+    border-bottom: 1px solid #e8edeb;
+    text-align: left;
+}
+
+th {
+    color: #586762;
+    font-size: .85rem;
+}
+
+td:last-child,
+th:last-child {
+    width: 100px;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+#message {
+    margin: 12px 0;
+    padding: 10px 12px;
+    border-radius: 6px;
+    background: #e5f2ec;
+}
+
+#message.error {
+    color: #8e2525;
+    background: #fbe9e7;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 600px) {
+    .field-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #create-form {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .level-row {
+        grid-template-columns: 42px 1fr auto;
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .panel {
+        padding: 14px;
+    }
+
+    th,
+    td {
+        padding: 6px 4px;
+    }
+}

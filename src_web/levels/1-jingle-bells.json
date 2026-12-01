@@ -1,0 +1,126 @@
+{
+    "name": "Jingle Bells",
+    "order": 1,
+    "original_file": "jingle-bells.wav",
+    "start_time": 0,
+    "bpm": 65,
+    "signature": "4/4",
+    "notes": [
+        {
+            "semitone": "G",
+            "octave": 4,
+            "hold": 1
+        },
+        {
+            "semitone": "E",
+            "octave": 5,
+            "hold": 1
+        },
+        {
+            "semitone": "D",
+            "octave": 5,
+            "hold": 1
+        },
+        {
+            "semitone": "C",
+            "octave": 5,
+            "hold": 1
+        },
+        {
+            "semitone": "G",
+            "octave": 4,
+            "hold": 3
+        },
+        {
+            "semitone": "G",
+            "octave": 4,
+            "hold": 0.5
+        },
+        {
+            "semitone": "G",
+            "octave": 4,
+            "hold": 0.5
+        },
+        {
+            "semitone": "G",
+            "octave": 4,
+            "hold": 1
+        },
+        {
+            "semitone": "E",
+            "octave": 5,
+            "hold": 1
+        },
+        {
+            "semitone": "D",
+            "octave": 5,
+            "hold": 1
+        },
+        {
+            "semitone": "C",
+            "octave": 5,
+            "hold": 1
+        },
+        {
+            "semitone": "A",
+            "octave": 4,
+            "hold": 4
+        },
+        {
+            "semitone": "A",
+            "octave": 4,
+            "hold": 1
+        },
+        {
+            "semitone": "F",
+            "octave": 5,
+            "hold": 1
+        },
+        {
+            "semitone": "E",
+            "octave": 5,
+            "hold": 1
+        },
+        {
+            "semitone": "D",
+            "octave": 5,
+            "hold": 1
+        },
+        {
+            "semitone": "B",
+            "octave": 4,
+            "hold": 4
+        },
+        {
+            "semitone": "G",
+            "octave": 5,
+            "hold": 1
+        },
+        {
+            "semitone": "G",
+            "octave": 5,
+            "hold": 1
+        },
+        {
+            "semitone": "F",
+            "octave": 5,
+            "hold": 1
+        },
+        {
+            "semitone": "D",
+            "octave": 5,
+            "hold": 1
+        },
+        {
+            "semitone": "E",
+            "octave": 5,
+            "hold": 4,
+            "includenext": true
+        },
+        {
+            "semitone": "C",
+            "octave": 5,
+            "hold": 4
+        }
+    ]
+}

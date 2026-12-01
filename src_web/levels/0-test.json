@@ -1,0 +1,108 @@
+{
+    "name": "Test Level",
+    "order": 0,
+    "bpm": 65,
+    "signature": "4/4",
+    "notes": [
+        {
+            "semitone": "G",
+            "octave": 4
+        },
+        {
+            "semitone": "E",
+            "octave": 5
+        },
+        {
+            "semitone": "D",
+            "octave": 5
+        },
+        {
+            "semitone": "C",
+            "octave": 5
+        },
+        {
+            "semitone": "G",
+            "octave": 4,
+            "hold": 3
+        },
+        {
+            "semitone": "G",
+            "octave": 4,
+            "hold": 0.5
+        },
+        {
+            "semitone": "G",
+            "octave": 4,
+            "hold": 0.5
+        },
+        {
+            "semitone": "G",
+            "octave": 4
+        },
+        {
+            "semitone": "E",
+            "octave": 5
+        },
+        {
+            "semitone": "D",
+            "octave": 5
+        },
+        {
+            "semitone": "C",
+            "octave": 5
+        },
+        {
+            "semitone": "A",
+            "octave": 4,
+            "hold": 4
+        },
+        {
+            "semitone": "A",
+            "octave": 4
+        },
+        {
+            "semitone": "F",
+            "octave": 5
+        },
+        {
+            "semitone": "E",
+            "octave": 5
+        },
+        {
+            "semitone": "D",
+            "octave": 5
+        },
+        {
+            "semitone": "B",
+            "octave": 4,
+            "hold": 4
+        },
+        {
+            "semitone": "G",
+            "octave": 5
+        },
+        {
+            "semitone": "G",
+            "octave": 5
+        },
+        {
+            "semitone": "F",
+            "octave": 5
+        },
+        {
+            "semitone": "D",
+            "octave": 5
+        },
+        {
+            "semitone": "E",
+            "octave": 5,
+            "hold":4,
+            "includenext": true
+        },
+        {
+            "semitone": "C",
+            "octave": 5,
+            "hold": 4
+        }
+    ]
+}

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Elf-Hero Level Editor</title>
+    <link rel="stylesheet" href="site.css">
+</head>
+<body>
+    <header>
+        <h1>ElfHero Level Editor</h1>
+    </header>
+    <main>
+        <p id="message" role="status" aria-live="polite" hidden></p>
+        <section id="dashboard">
+            <div class="toolbar">
+                <div>
+                    <h2>Levels</h2>
+                    <p class="hint">Select a level to edit its data and notes.</p>
+                </div>
+                <button id="new-level-button" type="button">Create level</button>
+            </div>
+            <form id="create-form" hidden>
+                <label for="new-level-name">New level name
+                    <input id="new-level-name" name="name" required maxlength="100">
+                </label>
+                <button type="submit">Create</button>
+                <button id="cancel-create" class="secondary" type="button">Cancel</button>
+            </form>
+            <div id="level-list" aria-live="polite"></div>
+        </section>
+
+        <section id="editor" hidden>
+            <div class="editor-heading">
+                <h2 id="level-title">Edit level</h2>
+                <button id="back-button" class="secondary" type="button">Back to dashboard</button>
+            </div>
+            <form id="level-form">
+                <section class="panel">
+                    <div class="field-grid">
+                        <label for="name">Name
+                            <input id="name" name="name" required maxlength="100">
+                        </label>
+                        <label for="order">Order
+                            <input id="order" name="order" type="number" step="1" required>
+                        </label>
+                        <label for="bpm">BPM
+                            <input id="bpm" name="bpm" type="number" step="1" required>
+                        </label>
+                        <label for="signature">Signature
+                            <input id="signature" name="signature" value="4/4" required>
+                        </label>
+                    </div>
+                </section>
+                <section class="panel">
+                    <div class="section-heading">
+                        <div>
+                            <h3>Notes timeline</h3>
+                            <p class="hint">Notes play in sequence. Duration defaults to 1 beat; enable “Play next together” to make a chord.</p>
+                        </div>
+                        <button id="add-note" type="button">Add note</button>
+                    </div>
+                    <table>
+                        <thead>
+                            <tr><th>Semitone</th><th>Duration (beats)</th><th>Octave</th><th>Play next together</th><th></th></tr>
+                        </thead>
+                        <tbody id="notes-body"></tbody>
+                    </table>
+                </section>
+
+                <section class="panel">
+                    <div class="section-heading">
+                        <div>
+                            <h3>Test Playback</h3>
+                            <p class="hint">Synthesizes each note at its octave (default 4).</p>
+                        </div>
+                        <div>
+                            <button id="play-notes" type="button">Play</button>
+                            <button id="stop-notes" class="secondary" type="button" hidden>Stop</button>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="form-actions">
+                    <button type="submit">Save changes</button>
+                    <button id="cancel-edit" class="secondary" type="button">Cancel</button>
+                </div>
+            </form>
+        </section>
+    </main>
+    <script src="site.js"></script>
+</body>
+</html>
