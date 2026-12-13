@@ -10,8 +10,16 @@ namespace Assets.Scripts
         public int Track;
         public string TrackName;
         public double Window;
-        public Dictionary<string, string> PitchMap;
+        public List<MappedPitch> PitchMap;
         public List<Note> Notes;
+    }
+
+
+    [System.Serializable]
+    public class MappedPitch
+    {
+        public string Pitch;
+        public string Combo;
     }
 
     [System.Serializable]

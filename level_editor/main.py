@@ -135,9 +135,9 @@ def build_notemap(notes, pitch_map):
     for t in sorted(lanes_at):
         combo = "".join(sorted(lanes_at[t], key=LANE_ORDER.index))
         beats.append({
-            "time": t,
-            "combo": combo,
-            "duration": round(duration_at[t], 3),
+            "Time": t,
+            "Combo": combo,
+            "Duration": round(duration_at[t], 3),
         })
     return beats
 
@@ -147,12 +147,14 @@ def save_notemap(midi_path, track_index, track_name, pitch_map, beats):
     out_path = JSON_DIR / f"{midi_path.stem}.json"
 
     data = {
-        "source": midi_path.name,
-        "track": track_index,
-        "track_name": track_name,
-        "window": WINDOW,
-        "pitch_map": {str(p): c for p, c in sorted(pitch_map.items())},
-        "notes": beats,
+        "Source": midi_path.name,
+        "Track": track_index,
+        "TrackName": track_name,
+        "Window": WINDOW,
+        "PitchMap": [
+            {"Pitch": p, "Combo": c} for p, c in sorted(pitch_map.items())
+        ],
+        "Notes": beats,
     }
     with open(out_path, "w") as f:
         json.dump(data, f, indent=2)
@@ -200,7 +202,7 @@ def main():
         out_path = save_notemap(midi_path, track_index,
                                 track.name or "(unnamed)", pitch_map, beats)
 
-        chords = sum(1 for b in beats if len(b["combo"]) > 1)
+        chords = sum(1 for b in beats if len(b["Combo"]) > 1)
         print(f"\nSaved {out_path.relative_to(BASE_DIR)}")
         print(f"  {len(beats)} beats, {chords} multi-lane beats, "
               f"{len(pitch_map)} pitches mapped")

@@ -1,208 +1,232 @@
 {
-  "source": "Jingle bells.mid",
-  "track": 0,
-  "track_name": "Grand Piano (Classic)",
-  "window": 12.0,
-  "pitch_map": {
-    "55": "A",
-    "57": "R",
-    "59": "DL",
-    "60": "AD",
-    "62": "D",
-    "64": "L",
-    "65": "AL",
-    "67": "AR"
-  },
-  "notes": [
+  "Source": "Jingle bells.mid",
+  "Track": 0,
+  "TrackName": "Grand Piano (Classic)",
+  "Window": 12.0,
+  "PitchMap": [
     {
-      "time": 0.0,
-      "combo": "A",
-      "duration": 0.231
+      "Pitch": 55,
+      "Combo": "A"
     },
     {
-      "time": 0.231,
-      "combo": "L",
-      "duration": 0.231
+      "Pitch": 57,
+      "Combo": "R"
     },
     {
-      "time": 0.462,
-      "combo": "D",
-      "duration": 0.231
+      "Pitch": 59,
+      "Combo": "DL"
     },
     {
-      "time": 0.692,
-      "combo": "AD",
-      "duration": 0.231
+      "Pitch": 60,
+      "Combo": "AD"
     },
     {
-      "time": 0.923,
-      "combo": "A",
-      "duration": 0.692
+      "Pitch": 62,
+      "Combo": "D"
     },
     {
-      "time": 1.615,
-      "combo": "A",
-      "duration": 0.115
+      "Pitch": 64,
+      "Combo": "L"
     },
     {
-      "time": 1.731,
-      "combo": "A",
-      "duration": 0.115
+      "Pitch": 65,
+      "Combo": "AL"
     },
     {
-      "time": 1.846,
-      "combo": "A",
-      "duration": 0.231
+      "Pitch": 67,
+      "Combo": "AR"
+    }
+  ],
+  "Notes": [
+    {
+      "Time": 0.0,
+      "Combo": "A",
+      "Duration": 0.231
     },
     {
-      "time": 2.077,
-      "combo": "L",
-      "duration": 0.231
+      "Time": 0.231,
+      "Combo": "L",
+      "Duration": 0.231
     },
     {
-      "time": 2.308,
-      "combo": "D",
-      "duration": 0.231
+      "Time": 0.462,
+      "Combo": "D",
+      "Duration": 0.231
     },
     {
-      "time": 2.538,
-      "combo": "AD",
-      "duration": 0.231
+      "Time": 0.692,
+      "Combo": "AD",
+      "Duration": 0.231
     },
     {
-      "time": 2.769,
-      "combo": "R",
-      "duration": 0.923
+      "Time": 0.923,
+      "Combo": "A",
+      "Duration": 0.692
     },
     {
-      "time": 3.692,
-      "combo": "R",
-      "duration": 0.231
+      "Time": 1.615,
+      "Combo": "A",
+      "Duration": 0.115
     },
     {
-      "time": 3.923,
-      "combo": "AL",
-      "duration": 0.231
+      "Time": 1.731,
+      "Combo": "A",
+      "Duration": 0.115
     },
     {
-      "time": 4.154,
-      "combo": "L",
-      "duration": 0.231
+      "Time": 1.846,
+      "Combo": "A",
+      "Duration": 0.231
     },
     {
-      "time": 4.385,
-      "combo": "D",
-      "duration": 0.231
+      "Time": 2.077,
+      "Combo": "L",
+      "Duration": 0.231
     },
     {
-      "time": 4.615,
-      "combo": "DL",
-      "duration": 0.923
+      "Time": 2.308,
+      "Combo": "D",
+      "Duration": 0.231
     },
     {
-      "time": 5.538,
-      "combo": "AR",
-      "duration": 0.231
+      "Time": 2.538,
+      "Combo": "AD",
+      "Duration": 0.231
     },
     {
-      "time": 5.769,
-      "combo": "AR",
-      "duration": 0.231
+      "Time": 2.769,
+      "Combo": "R",
+      "Duration": 0.923
     },
     {
-      "time": 6.0,
-      "combo": "AL",
-      "duration": 0.231
+      "Time": 3.692,
+      "Combo": "R",
+      "Duration": 0.231
     },
     {
-      "time": 6.231,
-      "combo": "D",
-      "duration": 0.231
+      "Time": 3.923,
+      "Combo": "AL",
+      "Duration": 0.231
     },
     {
-      "time": 6.462,
-      "combo": "ADL",
-      "duration": 0.923
+      "Time": 4.154,
+      "Combo": "L",
+      "Duration": 0.231
     },
     {
-      "time": 7.385,
-      "combo": "A",
-      "duration": 0.231
+      "Time": 4.385,
+      "Combo": "D",
+      "Duration": 0.231
     },
     {
-      "time": 7.615,
-      "combo": "L",
-      "duration": 0.231
+      "Time": 4.615,
+      "Combo": "DL",
+      "Duration": 0.923
     },
     {
-      "time": 7.846,
-      "combo": "D",
-      "duration": 0.231
+      "Time": 5.538,
+      "Combo": "AR",
+      "Duration": 0.231
     },
     {
-      "time": 8.077,
-      "combo": "AD",
-      "duration": 0.231
+      "Time": 5.769,
+      "Combo": "AR",
+      "Duration": 0.231
     },
     {
-      "time": 8.308,
-      "combo": "A",
-      "duration": 0.923
+      "Time": 6.0,
+      "Combo": "AL",
+      "Duration": 0.231
     },
     {
-      "time": 9.231,
-      "combo": "A",
-      "duration": 0.231
+      "Time": 6.231,
+      "Combo": "D",
+      "Duration": 0.231
     },
     {
-      "time": 9.462,
-      "combo": "L",
-      "duration": 0.231
+      "Time": 6.462,
+      "Combo": "ADL",
+      "Duration": 0.923
     },
     {
-      "time": 9.692,
-      "combo": "D",
-      "duration": 0.231
+      "Time": 7.385,
+      "Combo": "A",
+      "Duration": 0.231
     },
     {
-      "time": 9.923,
-      "combo": "AD",
-      "duration": 0.231
+      "Time": 7.615,
+      "Combo": "L",
+      "Duration": 0.231
     },
     {
-      "time": 10.154,
-      "combo": "R",
-      "duration": 0.692
+      "Time": 7.846,
+      "Combo": "D",
+      "Duration": 0.231
     },
     {
-      "time": 10.846,
-      "combo": "R",
-      "duration": 0.231
+      "Time": 8.077,
+      "Combo": "AD",
+      "Duration": 0.231
     },
     {
-      "time": 11.077,
-      "combo": "R",
-      "duration": 0.231
+      "Time": 8.308,
+      "Combo": "A",
+      "Duration": 0.923
     },
     {
-      "time": 11.308,
-      "combo": "AL",
-      "duration": 0.231
+      "Time": 9.231,
+      "Combo": "A",
+      "Duration": 0.231
     },
     {
-      "time": 11.538,
-      "combo": "L",
-      "duration": 0.231
+      "Time": 9.462,
+      "Combo": "L",
+      "Duration": 0.231
     },
     {
-      "time": 11.769,
-      "combo": "D",
-      "duration": 0.231
+      "Time": 9.692,
+      "Combo": "D",
+      "Duration": 0.231
     },
     {
-      "time": 12.0,
-      "combo": "AR",
-      "duration": 0.231
+      "Time": 9.923,
+      "Combo": "AD",
+      "Duration": 0.231
+    },
+    {
+      "Time": 10.154,
+      "Combo": "R",
+      "Duration": 0.692
+    },
+    {
+      "Time": 10.846,
+      "Combo": "R",
+      "Duration": 0.231
+    },
+    {
+      "Time": 11.077,
+      "Combo": "R",
+      "Duration": 0.231
+    },
+    {
+      "Time": 11.308,
+      "Combo": "AL",
+      "Duration": 0.231
+    },
+    {
+      "Time": 11.538,
+      "Combo": "L",
+      "Duration": 0.231
+    },
+    {
+      "Time": 11.769,
+      "Combo": "D",
+      "Duration": 0.231
+    },
+    {
+      "Time": 12.0,
+      "Combo": "AR",
+      "Duration": 0.231
     }
   ]
 }
