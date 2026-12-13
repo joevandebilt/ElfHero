@@ -1,0 +1,208 @@
+{
+  "source": "Jingle bells.mid",
+  "track": 0,
+  "track_name": "Grand Piano (Classic)",
+  "window": 12.0,
+  "pitch_map": {
+    "55": "A",
+    "57": "R",
+    "59": "DL",
+    "60": "AD",
+    "62": "D",
+    "64": "L",
+    "65": "AL",
+    "67": "AR"
+  },
+  "notes": [
+    {
+      "time": 0.0,
+      "combo": "A",
+      "duration": 0.231
+    },
+    {
+      "time": 0.231,
+      "combo": "L",
+      "duration": 0.231
+    },
+    {
+      "time": 0.462,
+      "combo": "D",
+      "duration": 0.231
+    },
+    {
+      "time": 0.692,
+      "combo": "AD",
+      "duration": 0.231
+    },
+    {
+      "time": 0.923,
+      "combo": "A",
+      "duration": 0.692
+    },
+    {
+      "time": 1.615,
+      "combo": "A",
+      "duration": 0.115
+    },
+    {
+      "time": 1.731,
+      "combo": "A",
+      "duration": 0.115
+    },
+    {
+      "time": 1.846,
+      "combo": "A",
+      "duration": 0.231
+    },
+    {
+      "time": 2.077,
+      "combo": "L",
+      "duration": 0.231
+    },
+    {
+      "time": 2.308,
+      "combo": "D",
+      "duration": 0.231
+    },
+    {
+      "time": 2.538,
+      "combo": "AD",
+      "duration": 0.231
+    },
+    {
+      "time": 2.769,
+      "combo": "R",
+      "duration": 0.923
+    },
+    {
+      "time": 3.692,
+      "combo": "R",
+      "duration": 0.231
+    },
+    {
+      "time": 3.923,
+      "combo": "AL",
+      "duration": 0.231
+    },
+    {
+      "time": 4.154,
+      "combo": "L",
+      "duration": 0.231
+    },
+    {
+      "time": 4.385,
+      "combo": "D",
+      "duration": 0.231
+    },
+    {
+      "time": 4.615,
+      "combo": "DL",
+      "duration": 0.923
+    },
+    {
+      "time": 5.538,
+      "combo": "AR",
+      "duration": 0.231
+    },
+    {
+      "time": 5.769,
+      "combo": "AR",
+      "duration": 0.231
+    },
+    {
+      "time": 6.0,
+      "combo": "AL",
+      "duration": 0.231
+    },
+    {
+      "time": 6.231,
+      "combo": "D",
+      "duration": 0.231
+    },
+    {
+      "time": 6.462,
+      "combo": "ADL",
+      "duration": 0.923
+    },
+    {
+      "time": 7.385,
+      "combo": "A",
+      "duration": 0.231
+    },
+    {
+      "time": 7.615,
+      "combo": "L",
+      "duration": 0.231
+    },
+    {
+      "time": 7.846,
+      "combo": "D",
+      "duration": 0.231
+    },
+    {
+      "time": 8.077,
+      "combo": "AD",
+      "duration": 0.231
+    },
+    {
+      "time": 8.308,
+      "combo": "A",
+      "duration": 0.923
+    },
+    {
+      "time": 9.231,
+      "combo": "A",
+      "duration": 0.231
+    },
+    {
+      "time": 9.462,
+      "combo": "L",
+      "duration": 0.231
+    },
+    {
+      "time": 9.692,
+      "combo": "D",
+      "duration": 0.231
+    },
+    {
+      "time": 9.923,
+      "combo": "AD",
+      "duration": 0.231
+    },
+    {
+      "time": 10.154,
+      "combo": "R",
+      "duration": 0.692
+    },
+    {
+      "time": 10.846,
+      "combo": "R",
+      "duration": 0.231
+    },
+    {
+      "time": 11.077,
+      "combo": "R",
+      "duration": 0.231
+    },
+    {
+      "time": 11.308,
+      "combo": "AL",
+      "duration": 0.231
+    },
+    {
+      "time": 11.538,
+      "combo": "L",
+      "duration": 0.231
+    },
+    {
+      "time": 11.769,
+      "combo": "D",
+      "duration": 0.231
+    },
+    {
+      "time": 12.0,
+      "combo": "AR",
+      "duration": 0.231
+    }
+  ]
+}
