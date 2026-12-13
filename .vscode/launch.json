@@ -1,13 +1,13 @@
 {
-    "configurations": [
+  "version": "0.2.0",
+  "configurations": [
     {
-        "name": "Launch Program",
-        "program": "${workspaceFolder}/src_web/server.js",
-        "request": "launch",
-        "skipFiles": [
-            "<node_internals>/**"
-        ],
-        "type": "node"
+      "name": "Python: Level Editor",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/level_editor/main.py",
+      "cwd": "${workspaceFolder}/level_editor",
+      "console": "integratedTerminal"
     }
-    ]
+  ]
 }
